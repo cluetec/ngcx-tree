@@ -43,7 +43,7 @@
     "@chromatic-com/storybook": "^5.6.1",
     "@fortawesome/fontawesome-free": "^7.3.1",
     "@storybook/addon-docs": "^10.6.7",
-    "@storybook/angular": "^10.6.7",
+    "@storybook/angular": "^11.0.2",
     "@types/eslint": "^9.6.1",
     "@types/jest": "^30.0.0",
     "eslint-plugin-prettier": "^5.5.7",
